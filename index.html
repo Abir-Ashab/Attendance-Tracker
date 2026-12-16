@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h1>Attendance Tracker</h1>
+        <p id="message" role="status" hidden></p>
+
+        <form id="pinForm" class="card" hidden>
+            <label>Lab PIN
+                <input type="password" id="pin" autocomplete="current-password" required>
+            </label>
+            <button type="submit">Open</button>
+        </form>
+
+        <div id="app" hidden>
+            <form id="entryForm" class="card">
+                <label>Name
+                    <input type="text" id="name" list="names" maxlength="50" autocomplete="off" required>
+                </label>
+                <datalist id="names"></datalist>
+                <label>Date <input type="date" id="date" required></label>
+                <label>Start <input type="time" id="start" required></label>
+                <label>End <input type="time" id="end"></label>
+                <button type="submit">Save</button>
+                <p class="hint">You can save the start time now and add the end time later.</p>
+            </form>
+
+            <section class="card">
+                <div class="toolbar">
+                    <label>Month <select id="month"></select></label>
+                    <button type="button" id="download" class="secondary">Download Excel</button>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr><th>Date</th><th>Name</th><th>Start</th><th>End</th><th>Hours</th></tr>
+                        </thead>
+                        <tbody id="rows"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
