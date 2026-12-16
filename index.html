@@ -25,8 +25,18 @@
                 </label>
                 <datalist id="names"></datalist>
                 <label>Date <input type="date" id="date" required></label>
-                <label>Start <input type="time" id="start" required></label>
-                <label>End <input type="time" id="end"></label>
+                <label>Start
+                    <span class="time">
+                        <input type="text" id="start" inputmode="numeric" maxlength="5" placeholder="9:00" autocomplete="off" required>
+                        <select id="startPeriod" aria-label="Start AM or PM"><option selected>AM</option><option>PM</option></select>
+                    </span>
+                </label>
+                <label>End
+                    <span class="time">
+                        <input type="text" id="end" inputmode="numeric" maxlength="5" placeholder="5:00" autocomplete="off">
+                        <select id="endPeriod" aria-label="End AM or PM"><option>AM</option><option selected>PM</option></select>
+                    </span>
+                </label>
                 <button type="submit">Save</button>
                 <p class="hint">You can save the start time now and add the end time later.</p>
             </form>
@@ -38,9 +48,7 @@
                 </div>
                 <div class="table-wrap">
                     <table>
-                        <thead>
-                            <tr><th>Date</th><th>Name</th><th>Start</th><th>End</th><th>Hours</th></tr>
-                        </thead>
+                        <thead id="head"></thead>
                         <tbody id="rows"></tbody>
                     </table>
                 </div>

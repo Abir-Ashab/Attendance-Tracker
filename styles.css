@@ -19,7 +19,7 @@ body {
     font: 16px/1.5 system-ui, sans-serif;
 }
 
-main { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
 h1 { margin: 0 0 1rem; font-size: 1.75rem; }
 
 .card {
@@ -31,7 +31,7 @@ h1 { margin: 0 0 1rem; font-size: 1.75rem; }
 }
 
 form.card { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
-form label { flex: 1 1 130px; }
+form label { flex: 1 1 150px; }
 label { color: var(--muted); font-size: 0.875rem; }
 
 input, select, button {
@@ -57,5 +57,10 @@ button:disabled { opacity: 0.5; cursor: default; }
 .toolbar { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; margin-bottom: 1rem; }
 .table-wrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-th, td { padding: 0.6rem 0.5rem; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
-th { color: var(--muted); font-size: 0.875rem; }
+th, td { padding: 0.5rem; border-bottom: 1px solid var(--border); text-align: center; white-space: nowrap; }
+th { border: 1px solid var(--border); background: light-dark(#daeef3, #164e63); font-size: 0.875rem; }
+.block td { background: light-dark(#e6b8b7, #7f3f3e); }
+.waiting { opacity: 0.6; }
+.time { display: flex; gap: 0.5rem; margin-top: 0.25rem; }
+.time input { flex: 1; min-width: 4rem; margin: 0; }
+.time select { margin: 0; }

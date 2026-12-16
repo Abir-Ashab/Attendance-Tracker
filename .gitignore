@@ -1,2 +1,6 @@
 google-apps-script/
 SETUP.md
+*.xlsx
+*.numbers
+.DS_Store
+seed.html
